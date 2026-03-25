@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>乐天的生活站</title>
+    <meta
+      name="description"
+      content="记录论文、课程、旅行与日常灵感的生活化个人网站。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="nav">
+        <a class="logo" href="#top">Life Notes</a>
+        <div class="links">
+          <a href="#about">关于我</a>
+          <a href="#papers">论文</a>
+          <a href="#courses">课程</a>
+          <a href="#travel">旅行</a>
+          <a href="#gallery">照片墙</a>
+          <a href="#contact">联系</a>
+        </div>
+      </nav>
+
+      <section class="intro">
+        <p class="tag">生活记录 · 学习成长 · 真实分享</p>
+        <h1>你好，我是张乐天</h1>
+        <p>
+          这里不是求职主页，而是我的长期生活档案。你会看到我读过的论文、学过的课程、去过的地方，以及一路上的好奇心。
+        </p>
+        <div class="hero-metrics">
+          <article>
+            <span class="metric-num">12+</span>
+            <span class="metric-label">论文笔记</span>
+          </article>
+          <article>
+            <span class="metric-num">8</span>
+            <span class="metric-label">课程复盘</span>
+          </article>
+          <article>
+            <span class="metric-num">15</span>
+            <span class="metric-label">旅行城市</span>
+          </article>
+        </div>
+      </section>
+    </header>
+
+    <main class="container">
+      <section id="about" class="card">
+        <h2>关于我</h2>
+        <p>
+          我习惯把输入变成输出：读论文时写摘要，学课程时做结构化笔记，旅行后记录路线、预算和“这趟为什么值得”。
+        </p>
+      </section>
+
+      <section id="papers" class="card">
+        <div class="section-head">
+          <h2>论文与研究</h2>
+          <a href="#contact" class="text-link">欢迎交流推荐论文</a>
+        </div>
+        <div class="grid two-col">
+          <article class="paper-item">
+            <p class="item-meta">2026 · 人机交互</p>
+            <h3>Paper A：情境化交互研究</h3>
+            <p>关注生活场景下交互负担，整理了实验设置与可复现实验要点。</p>
+            <div class="chips">
+              <span>用户研究</span>
+              <span>方法论</span>
+            </div>
+          </article>
+          <article class="paper-item">
+            <p class="item-meta">2025 · 学习科学</p>
+            <h3>Paper B：学习迁移机制综述</h3>
+            <p>对比不同认知框架，并附上我的阅读问题清单和反思。</p>
+            <div class="chips">
+              <span>综述</span>
+              <span>认知科学</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="courses" class="card">
+        <div class="section-head">
+          <h2>课程与学习</h2>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="tech">技术</button>
+            <button class="filter-btn" data-filter="humanity">人文</button>
+          </div>
+        </div>
+        <div class="grid two-col" id="course-list">
+          <article class="course-item" data-type="tech">
+            <p class="item-meta">技术课程</p>
+            <h3>课程：Web 开发实践</h3>
+            <p>完成个人站点从设计到部署，记录踩坑和性能优化清单。</p>
+          </article>
+          <article class="course-item" data-type="humanity">
+            <p class="item-meta">人文课程</p>
+            <h3>课程：城市与文化观察</h3>
+            <p>把旅行中的城市体验与课堂理论连接，形成系列短文。</p>
+          </article>
+          <article class="course-item" data-type="tech">
+            <p class="item-meta">技术课程</p>
+            <h3>课程：数据可视化基础</h3>
+            <p>用更直观的方式整理学习进度和旅行路线信息。</p>
+          </article>
+          <article class="course-item" data-type="humanity">
+            <p class="item-meta">人文课程</p>
+            <h3>课程：叙事写作训练</h3>
+            <p>聚焦“生活表达”，让论文和旅行记录更有可读性。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="travel" class="card">
+        <h2>旅行时间线</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2026.02</span>
+            <h3>杭州</h3>
+            <p>三天两夜，重点看博物馆与城市步道，预算控制在 1,200 元内。</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2025.10</span>
+            <h3>厦门</h3>
+            <p>慢节奏海边旅行，写了“城市松弛感”观察笔记。</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2025.05</span>
+            <h3>成都</h3>
+            <p>以街区漫游为主，整理了美食地图和交通建议。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="card">
+        <h2>旅行照片墙</h2>
+        <div class="gallery-grid">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
+            alt="海边黄昏"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1f?auto=format&fit=crop&w=1000&q=80"
+            alt="城市街景"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80"
+            alt="山地风景"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=1000&q=80"
+            alt="城市夜景"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80"
+            alt="森林与湖泊"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80"
+            alt="旅行路途"
+          />
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>联系我</h2>
+        <p>邮箱：yourname@example.com（记得换成你的真实邮箱）</p>
+        <p>你也可以在这里放公众号、即刻或小红书链接。</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> 张乐天 · 生活化个人网站</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
